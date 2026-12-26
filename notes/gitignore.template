@@ -24,3 +24,4 @@ desktop.ini
 
 # Power BI backup/temp artifacts (if not tracking PBIX directly)
 *~*.pbix
+
