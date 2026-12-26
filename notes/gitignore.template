@@ -1,1 +1,26 @@
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
+# Secrets & local config
+.env
+.env.*
+*.secret
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large raw datasets & local exports (keep samples small in a separate folder)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+
+# Power BI backup/temp artifacts (if not tracking PBIX directly)
+*~*.pbix
