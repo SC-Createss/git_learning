@@ -1,0 +1,28 @@
+# Branching, Pull Requests & Conflict Resolution
+
+## Branch Naming
+- `feat/<short-name>` — new query, script, or dashboard page
+- `fix/<short-name>` — bug or calculation fix
+- `docs/<short-name>` — README, schema notes, or deck updates
+
+## Standard Flow
+1. `git switch main && git pull`
+2. `git switch -c feat/add-refund-check`
+3. Make small, focused edits and commit
+4. `git push -u origin feat/add-refund-check`
+5. Open a Pull Request into `main`, review diffs, and merge
+
+## Resolving a Merge Conflict
+1. Run `git status` to see which files have conflicts.
+2. Open the file and locate the conflict markers:
+   - `<<<<<<< HEAD` (your current branch)
+   - `=======` (divider)
+   - `>>>>>>> branch-name` (incoming branch)
+3. Keep the intended logic, remove all marker lines, and re-test the script/query/file.
+4. Stage and finish:
+   - `git add <file>`
+   - `git commit` (or `git rebase --continue` if rebasing)
+
+## Merge vs. Rebase
+- **Merge:** Preserves exact branch history; safest default when collaborating.
+- **Rebase:** Replays commits for a linear log; avoid rebasing branches others have already pulled.
